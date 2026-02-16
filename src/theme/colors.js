@@ -1,0 +1,12 @@
+export const COLORS = {
+  PURPLE: "#6C63FF",
+  GRAD: ["#7C3AED", "#6C63FF", "#4F46E5"],
+  BG: "#F5F7FF",
+  BG_SOFT: "#F1F5F9",
+  CARD: "#FFFFFF",
+  TEXT: "#0F172A",
+  MUTED: "#64748B",
+  BORDER: "#EEF2F7",
+  BORDER_SOFT: "#E5E7EB",
+  DANGER: "#B91C1C",
+};
